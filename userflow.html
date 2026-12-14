@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User journey — Cleopatra Alexandria</title>
+<meta name="description" content="The booking journey and screen states for the Cleopatra site.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap topbar__inner">
+    <span>Reservations +20 3 555 0100</span>
+    <span>Corniche El Geish, Alexandria <i class="dot"></i> Check-in 15:00</span>
+    <span>EN / AR</span>
+  </div>
+</div>
+<header class="header header--solid">
+  <div class="wrap header__inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+<circle cx="17" cy="17" r="7.2" stroke="currentColor" stroke-width="1"/>
+<circle cx="17" cy="17" r="1.6" fill="currentColor"/>
+<g stroke="currentColor" stroke-width=".8" stroke-linecap="round">
+<path d="M17 1.5v5M17 27.5v5M1.5 17h5M27.5 17h5M6.2 6.2l3.5 3.5M24.3 24.3l3.5 3.5M27.8 6.2l-3.5 3.5M9.7 24.3l-3.5 3.5"/>
+</g></svg></span>
+      <span>
+        <span class="brand__word">Cleopatra</span>
+        <span class="brand__sub">Alexandria · Est. 1932</span>
+      </span>
+    </a>
+    <nav class="nav">
+        <a href="rooms.html">Stay</a>
+        <a href="dining.html">Dine</a>
+        <a href="spa.html">Spa</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">Story</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header__actions">
+      <span class="header__phone">+20 3 555 0100</span>
+      <a class="btn btn--sm btn--gold" href="booking.html">Book a stay</a>
+      <button class="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+
+<section class="section" style="padding:80px 0 40px">
+  <div class="wrap">
+    <span class="eyebrow">User journey</span>
+    <h1 class="h2 mt-16">From the first look to the second visit</h1>
+    <p class="lead mt-24" style="max-width:64ch">Four stages, thirteen screens. The booking path is three clicks from any room; everything else exists to make the reservation feel like an obvious next step rather than a form.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:24px">
+  <div class="wrap">
+    <div class="flow">
+      <div class="flow__col">
+        <div class="flow__label">1 &middot; Discover</div>
+        <div class="node node--start"><b>Home</b><span>Hero, the house, rooms, experiences</span></div>
+        <div class="node"><b>Rooms &amp; Suites</b><span>Six types, rates, availability bar<i class="node__arrow">&rarr;</i></span></div>
+        <div class="node"><b>Room detail</b><span>Gallery, details, sticky booking card</span></div>
+      </div>
+      <div class="flow__col">
+        <div class="flow__label">2 &middot; Decide</div>
+        <div class="node"><b>Check availability</b><span>Dates, guests, one field per decision</span></div>
+        <div class="node"><b>Choose your room</b><span>Rate, what is included, only 1 left</span></div>
+        <div class="node"><b>Guest details</b><span>Name, contact, arrival time</span></div>
+      </div>
+      <div class="flow__col">
+        <div class="flow__label">3 &middot; Book</div>
+        <div class="node"><b>Payment</b><span>No card now, paid on arrival</span></div>
+        <div class="node node--end"><b>Confirmation</b><span>Reference, directions, add to calendar</span></div>
+        <div class="node"><b>Pre-arrival email</b><span>Driver, dinner, hammam, 48h before</span></div>
+      </div>
+      <div class="flow__col">
+        <div class="flow__label">4 &middot; Stay</div>
+        <div class="node"><b>Arrival</b><span>Check-in 15:00, key and a person</span></div>
+        <div class="node"><b>In stay</b><span>Dining, spa, experiences, concierge</span></div>
+        <div class="node"><b>Check-out &amp; review</b><span>Bill by email, one question, no form</span></div>
+      </div>
+    </div>
+
+    <div class="rule rule--wide mt-64"></div>
+
+    <div class="grid-3 mt-48">
+      <div>
+        <span class="eyebrow">Support paths</span>
+        <p class="small mt-16">Contact form, telephone, and the concierge email all reach a person within one working day. Every page ends with a way to ask a question before booking.</p>
+      </div>
+      <div>
+        <span class="eyebrow">Where people drop</span>
+        <p class="small mt-16">Rate and cancellation terms are the two questions that stop a booking, so both sit next to the price on every room card and again in the summary.</p>
+      </div>
+      <div>
+        <span class="eyebrow">Mobile first</span>
+        <p class="small mt-16">The booking path is built at 390 px first: the availability bar sticks, the summary moves under the room list, and no step needs a horizontal scroll.</p>
+      </div>
+    </div>
+
+    <div class="sec-head mt-64" style="margin-bottom:32px">
+      <div class="sec-head__text"><span class="eyebrow">States</span><h2 class="h2">What the screens cover</h2></div>
+    </div>
+    <div class="grid-4">
+      <div class="node"><b>Empty</b><span>No rooms for these dates &mdash; nearest alternatives</span></div>
+      <div class="node"><b>Scarcity</b><span>Only 1 left at this rate</span></div>
+      <div class="node"><b>Error</b><span>Field-level, never a modal</span></div>
+      <div class="node"><b>Success</b><span>Reference, what happens next</span></div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark"><svg width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+<circle cx="17" cy="17" r="7.2" stroke="currentColor" stroke-width="1"/>
+<circle cx="17" cy="17" r="1.6" fill="currentColor"/>
+<g stroke="currentColor" stroke-width=".8" stroke-linecap="round">
+<path d="M17 1.5v5M17 27.5v5M1.5 17h5M27.5 17h5M6.2 6.2l3.5 3.5M24.3 24.3l3.5 3.5M27.8 6.2l-3.5 3.5M9.7 24.3l-3.5 3.5"/>
+</g></svg></span>
+          <span>
+            <span class="brand__word">Cleopatra</span>
+            <span class="brand__sub">Alexandria · Est. 1932</span>
+          </span>
+        </a>
+        <p>A seafront house on the Corniche El Geish — eighty-four rooms, three kitchens and a rooftop that belongs to the sunset.</p>
+      </div>
+      <div>
+        <h5>Stay</h5>
+        <ul>
+          <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+          <li><a href="suite.html">Cleopatra Suite</a></li>
+          <li><a href="booking.html">Reservations</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Discover</h5>
+        <ul>
+          <li><a href="dining.html">Dining</a></li>
+          <li><a href="spa.html">Spa &amp; Hammam</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">Our Story</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>The Letter</h5>
+        <p class="small" style="color:rgba(246,241,231,.6);font-size:14px">Seasonal notes from Alexandria — new menus, quiet weeks by the sea, and rooms released before they go public.</p>
+        <form class="news" onsubmit="return false">
+          <input type="email" placeholder="Your email address" aria-label="Email">
+          <button type="submit">Join</button>
+        </form>
+        <p class="small mt-16" style="color:rgba(246,241,231,.42);font-size:12px">Corniche El Geish, Sidi Bishr, Alexandria 21611, Egypt</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Cleopatra Alexandria. All rights reserved.</span>
+      <div class="social">
+        <a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a>
+      </div>
+      <span>Privacy · Terms · Cookies</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
